@@ -19,7 +19,6 @@ An end-to-end **Microsoft Power BI** portfolio project analyzing a 25,000-row Ca
 * **Relationships & Cardinality:** One-to-many (`1:*`) single-direction cross-filtering from dimensions to `Fact_Orders`, with an **active** relationship on `Dim_Date[Date] -> Fact_Orders[Order_Date]` and an **inactive** role-playing relationship on `Dim_Date[Date] -> Fact_Orders[Ship_Date]` activated dynamically via `USERELATIONSHIP`.
 * **Measures Organization:** All calculations centralized in a dedicated `_Measures` table using `VAR`/`RETURN` structure and safe `DIVIDE` handling.
 
-![Star Schema Data Model](images/data_model_star_schema.png)
 
 ---
 
